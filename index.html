@@ -1,0 +1,14 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="at.svg"><title>Andrew Tomilin · Music</title>
+<link rel="stylesheet" href="style.css">
+<body><header><b><img src="at.svg" width="43" alt="AT"></b><a href="#catalog">Дискография</a><a id="musicLink" hidden href="#music">Плеер</a><a id="liveLink" hidden href="#concert">Live</a></header>
+<main><section class="hero"><div><small>GUITAR &nbsp; / &nbsp; ROCK &nbsp; / &nbsp; SOUNDTRACK</small><h1>Andrew<br>Tomilin<span>.</span></h1>
+<nav id="links"><a href="https://soundcloud.com/daariatara">SoundCloud ↗</a><a href="https://music.apple.com/us/artist/andrew-tomilin/1458522142?l=ru">Apple Music ↗</a><a href="https://open.spotify.com/artist/2yapxbqDHi1mKeabyqnDp8">Spotify ↗</a></nav></div><div class="disc"><img src="covers/52.webp" alt="Andrew Tomilin"></div></section>
+
+<section hidden id="music"><small>SELECTED TRACKS</small><h2 id="current"></h2><audio controls preload="none"></audio><p id="status" role="status"></p><div id="related"></div><div id="queue"></div></section>
+<section id="catalog"><h2>Дискография</h2><div class="bar"><button aria-pressed="true">Альбомы</button><button aria-pressed="false">Синглы</button><input type="search" placeholder="Поиск по всем трекам" aria-label="Поиск по всем трекам"></div><div id="grid"></div></section>
+<section hidden id="concert"><h2>Live</h2><div id="clips"></div></section></main>
+<footer>ANDREW TOMILIN <a href="#">Наверх ↑</a></footer>
+<dialog id="release"><form method="dialog"><button aria-label="Закрыть">×</button></form><article></article></dialog>
+<dialog id="cinema"><button id="exit" aria-label="Закрыть">×</button><video controls playsinline></video><p></p><div></div></dialog>
+<script src="catalog.js"></script><script src="media.js"></script><script src="youtube.js"></script><script src="app.js"></script></body></html>
